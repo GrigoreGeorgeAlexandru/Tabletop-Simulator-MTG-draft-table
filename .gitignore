@@ -1,0 +1,9 @@
+# Local/editor files
+*.tmp
+*.bak
+*.orig
+.vscode/
+.idea/
+
+# Full Tabletop Simulator save exports are kept outside this source archive
+TS_Save_*.json
